@@ -1,5 +1,7 @@
 # 映序 · 本地视频工作室
 
+[English](README.en.md) · 简体中文
+
 **把复杂的本地 AI 视频操作，整理成中文生成界面和分镜工作流。**
 
 [下载源码预览](https://github.com/hsjsbajnzj-dotcom/yingxu-video-studio/releases) · [快速上手](docs/QUICKSTART.md) · [首批试用](docs/TRY_IT.md) · [反馈问题](https://github.com/hsjsbajnzj-dotcom/yingxu-video-studio/issues/new/choose)
