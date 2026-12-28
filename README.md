@@ -69,7 +69,7 @@ Yingxu is an experimental Chinese-language interface and shot workflow for indep
 
 ## 发布前阅读
 
-- [发布门槛](NOT_READY_FOR_PUBLIC_RELEASE.md)
+- [路线图与发布门槛](ROADMAP.md)
 - [第三方边界](THIRD_PARTY_NOTICES.md)
 - [安全边界](SECURITY.md)
 - [贡献指南](CONTRIBUTING.md)
