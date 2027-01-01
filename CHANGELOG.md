@@ -2,6 +2,8 @@
 
 ## 未发布（Unreleased）
 
+- 2027-01-01：新增 docs/PROJECT_FORMAT.md，按当前代码说明分镜项目导出/导入 JSON 的顶层与镜头字段、导入规则和限制（对应 issue #2）；仅为文档，不改变格式本身，文件仍无 schema 版本号、不承诺跨版本兼容。
+
 - 2026-12-28：NOT_READY_FOR_PUBLIC_RELEASE.md 更名为 ROADMAP.md 并更新勾选状态（仓库公开项已完成），README 链接同步更新；未验收与许可待核查项保持不变。
 
 - 2026-12-23：新增英文 README（README.en.md），中文 README 顶部加入语言切换链接，方便非中文用户了解项目定位与实验性边界。
